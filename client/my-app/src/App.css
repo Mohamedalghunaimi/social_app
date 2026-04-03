@@ -1,0 +1,17 @@
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.semi-black {
+    background-color: rgba(0,0,0,0.8);
+}
+
+.semi-black2 {
+    background-color: rgba(0,0,0,0.5);
+}
+
+.parent:hover .child {
+    display: flex;
+    color: white;
+    cursor: pointer;
+}
